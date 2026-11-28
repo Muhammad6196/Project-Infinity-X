@@ -142,6 +142,7 @@ local GAME_DISPATCH = {
     [6035872082]  = FLOWAUTH,
     [4778845442]  = FLOWAUTH,
     [10762636904] = FLOWAUTH,
+    [133151378618377] = FLOWAUTH,
 }
 
 local pid = game.PlaceId
