@@ -142,7 +142,7 @@ local GAME_DISPATCH = {
     [6035872082]  = FLOWAUTH,
     [4778845442]  = FLOWAUTH,
     [10762636904] = FLOWAUTH,
-    [10701622575] = FLOWAUTH,
+    [10701622575] = FLOWAUTH, --Steal An Anime Pack
 }
 
 local pid = game.PlaceId
