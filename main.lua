@@ -114,10 +114,10 @@ local DISPATCH = {
     [70845479499574]  = "https://vss.pandadevelopment.net/virtual/file/9da5b88f3b6d4846",         -- Bite By Night
     [92416421522960]  = "https://vss.pandadevelopment.net/virtual/file/c080c84b98754c18",         -- Slime RNG
     [107778070777162] = "https://vss.pandauth.com/kv/9d4a05ed8176e298",                           -- Steal An Egg
-    [85738654635245]  = FLOWAUTH, 
+    [85738654635245]  = FLOWAUTH,                                                                  -- Climb For Animals Eggs
     --Sell Fries
-    [139542527731344] = FLOWAUTH,
-    [94891079210424]  = FLOWAUTH,
+    [139542527731344] = FLOWAUTH,                                                                  -- Sell Fries (unverified ID; kept as provided)
+    [94891079210424]  = FLOWAUTH,                                                                  -- Sell Fries
     -- PS99
     [140403681187145] = FLOWAUTH,
     [17503543197]     = FLOWAUTH,
@@ -133,15 +133,15 @@ local DISPATCH = {
     [920587237]       = FLOWAUTH,  -- Adopt Me
     [78490532994307]  = FLOWAUTH,  -- Build An Ant Empire
     [111543903102439] = FLOWAUTH,  -- +1 Skipping Stone
-    [113290951185459] = FLOWAUTH,
-    [107535308163741] = FLOWAUTH,
-    [120219252362013] = FLOWAUTH,
+    [113290951185459] = FLOWAUTH,  -- Anime Dice
+    [107535308163741] = FLOWAUTH,  -- Huss Valley
+    [120219252362013] = FLOWAUTH,  -- Throw Food For Animals
 }
 
 local GAME_DISPATCH = {
-    [6035872082]  = FLOWAUTH,
-    [4778845442]  = FLOWAUTH,
-    [10762636904] = FLOWAUTH,
+    [6035872082]  = FLOWAUTH, -- RIVALS (universe ID)
+    [4778845442]  = FLOWAUTH, -- Legacy Toilet Tower Defense (universe ID)
+    [10762636904] = FLOWAUTH, -- Cameraman Tower Defense (universe ID)
     [10701622575] = FLOWAUTH, --Steal An Anime Pack
 }
 
