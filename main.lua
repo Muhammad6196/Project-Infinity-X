@@ -136,6 +136,7 @@ local DISPATCH = {
     [113290951185459] = FLOWAUTH,  -- Anime Dice
     [107535308163741] = FLOWAUTH,  -- Huss Valley
     [120219252362013] = FLOWAUTH,  -- Throw Food For Animals
+    [127888232241302] = FLOWAUTH,  -- Anime Pixel Legends
 }
 
 local GAME_DISPATCH = {
