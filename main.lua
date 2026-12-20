@@ -144,6 +144,7 @@ local GAME_DISPATCH = {
     [4778845442]  = FLOWAUTH, -- Legacy Toilet Tower Defense (universe ID)
     [10762636904] = FLOWAUTH, -- Cameraman Tower Defense (universe ID)
     [10701622575] = FLOWAUTH, --Steal An Anime Pack
+    [10774649708] = FLOWAUTH, --Chop A Tree and Grow An Egg
 }
 
 local pid = game.PlaceId
