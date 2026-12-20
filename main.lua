@@ -108,7 +108,6 @@ local DISPATCH = {
     [127742093697776] = "https://pandadevelopment.net/virtual/file/f269d7846cd7a206",             -- Plant vs Brainrots
     [9872472334]      = "https://vss.pandadevelopment.net/virtual/file/a6242f0749304af0",         -- Evade
     [121864768012064] = FLOWAUTH,                                                                  -- Fish It
-    [142823291]       = FLOWAUTH,                                                                  -- MM2
     [16552821455]     = "https://vss.pandadevelopment.net/virtual/file/f1a3c3bf15b5463b",         -- Dandy World
     [124473577469410] = "https://vss.pandadevelopment.net/virtual/file/8cb263cd3de34c26",         -- Be A Lucky Block
     [70845479499574]  = "https://vss.pandadevelopment.net/virtual/file/9da5b88f3b6d4846",         -- Bite By Night
@@ -145,6 +144,7 @@ local GAME_DISPATCH = {
     [10762636904] = FLOWAUTH, -- Cameraman Tower Defense (universe ID)
     [10701622575] = FLOWAUTH, --Steal An Anime Pack
     [10774649708] = FLOWAUTH, --Chop A Tree and Grow An Egg
+    [66654135]    = FLOWAUTH,                                                                  -- MM2
 }
 
 local pid = game.PlaceId
