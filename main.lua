@@ -112,7 +112,6 @@ local DISPATCH = {
     [124473577469410] = "https://vss.pandadevelopment.net/virtual/file/8cb263cd3de34c26",         -- Be A Lucky Block
     [70845479499574]  = "https://vss.pandadevelopment.net/virtual/file/9da5b88f3b6d4846",         -- Bite By Night
     [92416421522960]  = "https://vss.pandadevelopment.net/virtual/file/c080c84b98754c18",         -- Slime RNG
-    [107778070777162] = "https://vss.pandauth.com/kv/9d4a05ed8176e298",                           -- Steal An Egg
     [85738654635245]  = FLOWAUTH,                                                                  -- Climb For Animals Eggs
     --Sell Fries
     [139542527731344] = FLOWAUTH,                                                                  -- Sell Fries (unverified ID; kept as provided)
@@ -144,6 +143,7 @@ local GAME_DISPATCH = {
     [10762636904] = FLOWAUTH, -- Cameraman Tower Defense (universe ID)
     [10701622575] = FLOWAUTH, --Steal An Anime Pack
     [10774649708] = FLOWAUTH, --Chop A Tree and Grow An Egg
+    [10563114921] = FLOWAUTH, -- steal an egg
     [66654135]    = FLOWAUTH,                                                                  -- MM2
 }
 
